@@ -1,208 +1,163 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
+
     <meta charset="UTF-8">
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Cementín</title>
+
     <link rel="stylesheet" href="./css/style.css">
+
 </head>
+
 <body>
-    <header>
+
+<header>
+
     <nav class="navbar">
 
-        <!-- LOGO -->
-
         <div class="logo">
+
             <img src="./img/logoCementinblanco.png" alt="Logo Cementín">
+
         </div>
 
-        <!-- LINKS -->
-
         <ul class="nav-links">
-            <li><a href="./index.html">Inicio</a></li>
-            <li><a href="./pages/productos.html">Productos</a></li>
-            <li><a href="./pages/nosotros.html">Nosotros</a></li>
-            <li><a href="./pages/contacto.html">Contactos</a></li>
+
+            <li>
+                <a href="./index.html">Inicio</a>
+            </li>
+
+            <li>
+                <a href="./pages/productos.html">Productos</a>
+            </li>
+
+            <li>
+                <a href="./pages/nosotros.html">Nosotros</a>
+            </li>
+
+            <li>
+                <a href="./pages/contacto.html">Contacto</a>
+            </li>
+
+            <li>
+                <a href="./pages/carrito.html">
+                    🛒 Carrito
+                    <span id="contador-carrito">0</span>
+                </a>
+            </li>
+
         </ul>
 
     </nav>
+
 </header>
 
-    <main>
+<main>
 
     <section class="titulo">
+
         <h1>Cementín</h1>
-        <p>Piezas de cemento para decoración moderna</p>
-    </section>
 
-    <section class="contenedor-cards">
-
-        <!-- CARD 1 -->
-        <article class="card">
-            <img src="./img/bacha-de-apoyo-cemento-rustico-r.jpg" alt="Bacha de Cemento">
-            
-            <div class="contenido-card">
-                <h2>Bacha de Cemento</h2>
-
-                <p>
-                    Bacha artesanal de cemento con diseño moderno y terminación minimalista. Ideal para baños y espacios contemporáneos.
-                </p>
-
-                <h3>$45.000</h3>
-
-                <button class="btn-comprar">
-                    Comprar
-                </button>
-            </div>
-        </article>
-
-        <!-- CARD 2 -->
-        <article class="card">
-            <img src="./img/619ytP0j6JL.jpg" alt="Platos de cemento">
-
-            <div class="contenido-card">
-                <h2>Platos de cemento</h2>
-
-                <p>
-                    Platos decorativos realizados en cemento blanco, perfectos para organizar objetos o complementar la decoración del hogar.
-                </p>
-
-                <h3>$12.500</h3>
-
-                <button class="btn-comprar">
-                    Comprar
-                </button>
-            </div>
-        </article>
-
-        <!-- CARD 3 -->
-        <article class="card">
-            <img src="./img/D_NQ_NP_970845-MLA106205213837_0.jpg" alt="Plato para macetas">
-
-            <div class="contenido-card">
-                <h2>Plato para macetas Hexagonales</h2>
-
-                <p>
-                    Base de cemento resistente y elegante para macetas. Ayuda a proteger superficies mientras aporta un estilo moderno.
-                </p>
-
-                <h3>$8.900</h3>
-
-                <button class="btn-comprar">
-                    Comprar
-                </button>
-            </div>
-        </article>
-
-        <!-- CARD 4 -->
-        <article class="card">
-            <img src="./img/img_8756-0c29a68fe53e958fe617228.jpg" alt="Mini Floreros">
-
-            <div class="contenido-card">
-                <h2>Mini Floreros</h2>
-
-                <p>
-                    Pequeños floreros de cemento con diseño delicado y minimalista, ideales para decorar escritorios, mesas y estanterías.
-                </p>
-
-                <h3>$6.500</h3>
-
-                <button class="btn-comprar">
-                    Comprar
-                </button>
-            </div>
-        </article>
-
-        <!-- CARD 5 -->
-        <article class="card">
-            <img src="./img/maceta_poli-32de2e06de218d67d217.jpg" alt="Mini Macetas">
-
-            <div class="contenido-card">
-                <h2>Mini Macetas</h2>
-
-                <p>
-                    Mini macetas artesanales perfectas para cactus, suculentas y pequeñas plantas decorativas.
-                </p>
-
-                <h3>$7.200</h3>
-
-                <button class="btn-comprar">
-                    Comprar
-                </button>
-            </div>
-        </article>
-
-        <!-- CARD 6 -->
-        <article class="card">
-            <img src="./img/maceta-cemento-cuadrado-300x300.jpg" alt="Macetas cuadradas">
-
-            <div class="contenido-card">
-                <h2>Macetas cuadradas</h2>
-
-                <p>
-                    Macetas cuadradas de cemento con estilo moderno y acabado prolijo, ideales para interiores y exteriores.
-                </p>
-
-                <h3>$15.000</h3>
-
-                <button class="btn-comprar">
-                    Comprar
-                </button>
-            </div>
-        </article>
+        <p>
+            Piezas de cemento para decoración moderna
+        </p>
 
     </section>
+
+
+    <!-- PRODUCTOS DESTACADOS -->
+
+    <section
+        class="contenedor-cards"
+        id="contenedor-inicio">
+
+    </section>
+
+
+    <div style="text-align:center; margin-bottom:60px;">
+
+        <a href="./pages/productos.html">
+
+            <button class="btn-comprar">
+
+                Ver todos los productos
+
+            </button>
+
+        </a>
+
+    </div>
 
 </main>
-<!-- FOOTER -->
+
 
 <footer class="footer">
 
     <div class="footer-contenido">
 
-        <!-- MARCA -->
-
         <div class="footer-seccion">
+
             <h3>Cementín</h3>
 
             <p>
+
                 Decoración artesanal en cemento con diseños modernos y minimalistas.
+
             </p>
+
         </div>
 
-        <!-- CONTACTO -->
 
         <div class="footer-seccion">
+
             <h3>Contacto</h3>
 
             <p>📍 Uruguay 229 CABA</p>
+
             <p>📞 +54 9 3755 702020</p>
+
             <p>✉ contacto@cementin.com</p>
+
         </div>
 
-        <!-- REDES -->
 
         <div class="footer-seccion">
+
             <h3>Redes</h3>
 
             <p>Instagram: @cementin</p>
+
             <p>Facebook: Cementín</p>
+
             <p>WhatsApp disponible</p>
+
         </div>
 
     </div>
 
-   <!-- COPYRIGHT -->
 
-<div class="footer-copy">
+    <div class="footer-copy">
 
-    <img src="./img/logoCementinblanco.png" alt="Logo Cementín">
+        <img
+            src="./img/logoCementinblanco.png"
+            alt="Logo Cementín">
 
-    <p>
-        © 2026 Cementín - Todos los derechos reservados
-    </p>
+        <p>
 
-</div>
+            © 2026 Cementín - Todos los derechos reservados
+
+        </p>
+
+    </div>
+
 </footer>
+
+<script type="module" src="./js/inicio.js"></script>
+
 </body>
+
 </html>

@@ -11,106 +11,62 @@
 </head>
 
 <body>
+
 <header>
     <nav class="navbar">
 
         <!-- LOGO -->
-
         <div class="logo">
             <img src="../img/logoCementinblanco.png" alt="Logo Cementín">
         </div>
 
         <!-- LINKS -->
-
         <ul class="nav-links">
             <li><a href="../index.html">Inicio</a></li>
             <li><a href="./productos.html">Productos</a></li>
             <li><a href="./nosotros.html">Nosotros</a></li>
-            <li><a href="../pages/contacto.html">Contactos</a></li>
+            <li><a href="./contacto.html">Contactos</a></li>
+            <li><a href="./carrito.html">🛒 Carrito<span id="contador-carrito">0</span></a>
+</li>
         </ul>
 
     </nav>
 </header>
 
-    <!-- MAIN -->
+<main>
 
-    <main>
+    <!-- TITULO -->
 
-        <!-- TITULO -->
+    <section class="titulo">
+        <h1>Nuestros Productos</h1>
 
-        <section class="titulo">
-            <h1>Nuestros Productos</h1>
+        <p>
+            Trabajamos con cemento blanco y materiales de alta calidad para lograr piezas modernas, resistentes y elegantes.
+        </p>
+    </section>
 
-            <p>
-                Trabajamos con cemento blanco y materiales de alta calidad para lograr piezas modernas, resistentes y elegantes.
-            </p>
-        </section>
+    <!-- TEXTO -->
 
-        <!-- TEXTO -->
+    <section class="info-productos">
 
-        <section class="info-productos">
+        <p>
+            En Cementín elaboramos piezas decorativas utilizando cemento blanco premium, pigmentos de excelente terminación y moldes cuidadosamente diseñados para lograr acabados únicos.
+        </p>
 
-            <p>
-                En Cementín elaboramos piezas decorativas utilizando cemento blanco premium, pigmentos de excelente terminación y moldes cuidadosamente diseñados para lograr acabados únicos.
-            </p>
+        <p>
+            Cada producto está pensado para aportar estilo y personalidad a espacios interiores y exteriores. Buscamos combinar diseño moderno, resistencia y detalles artesanales en cada creación.
+        </p>
 
-            <p>
-                Cada producto está pensado para aportar estilo y personalidad a espacios interiores y exteriores. Buscamos combinar diseño moderno, resistencia y detalles artesanales en cada creación.
-            </p>
+    </section>
 
-        </section>
+    <!-- LAS TARJETAS SE GENERAN CON JAVASCRIPT -->
 
-        <!-- CARDS -->
+    <section class="contenedor-cards" id="contenedor-tarjetas">
 
-        <section class="contenedor-cards">
+    </section>
 
-    <!-- CARD 1 -->
+</main>
 
-    <article class="card">
-
-        <img src="../img/img products/D_NQ_NP_2X_805605-MLA72530725063.jpg" alt="Cemento blanco">
-
-        <div class="contenido-card">
-
-            <h2>Cemento Blanco</h2>
-
-            <p>
-                Cemento blanco de alta calidad ideal para crear piezas decorativas modernas con acabados finos, resistentes y elegantes.
-            </p>
-
-            <button class="btn-comprar">
-                Comprar
-            </button>
-
-        </div>
-
-    </article>
-
-    <!-- CARD 2 -->
-
-    <article class="card">
-
-        <img src="../img/img products/D_NQ_NP_2X_885593-MLA31048022057.jpg" alt="Aditivo para cemento">
-
-        <div class="contenido-card">
-
-            <h2>Aditivo Endurecedor</h2>
-
-            <p>
-                Aditivo especial utilizado para aumentar la dureza, resistencia y durabilidad de las piezas de cemento decorativo.
-            </p>
-
-            <button class="btn-comprar">
-                Comprar
-            </button>
-
-        </div>
-
-    </article>
-
-</section>
-
-    </main>
 <!-- FOOTER -->
 
 <footer class="footer">
@@ -151,16 +107,19 @@
 
     <!-- COPYRIGHT -->
 
-<div class="footer-copy">
+    <div class="footer-copy">
 
-    <img src="../img/logoCementinblanco.png" alt="Logo Cementín">
+        <img src="../img/logoCementinblanco.png" alt="Logo Cementín">
 
-    <p>
-        © 2026 Cementín - Todos los derechos reservados
-    </p>
+        <p>
+            © 2026 Cementín - Todos los derechos reservados
+        </p>
 
-</div>
+    </div>
 
 </footer>
+
+<script type="module" src="../js/index.js"></script>
+
 </body>
 </html>

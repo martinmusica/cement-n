@@ -1,0 +1,86 @@
+[
+    {
+        "id": 1,
+        "nombre": "Maceta Cónica",
+        "descripcion": "Maceta artesanal de cemento con diseño moderno y acabado minimalista.",
+        "precio": 18500,
+        "imagen": "../img/img-products/maceta-conica.jpg"
+    },
+    {
+        "id": 2,
+        "nombre": "Maceta Cilíndrica",
+        "descripcion": "Ideal para suculentas y plantas de interior. Fabricada en cemento de alta calidad.",
+        "precio": 22400,
+        "imagen": "../img/img-products/maceta-cilindro.jpg"
+    },
+    {
+        "id": 3,
+        "nombre": "Maceta Hexagonal",
+        "descripcion": "Diseño geométrico que aporta un estilo contemporáneo a cualquier ambiente.",
+        "precio": 21000,
+        "imagen": "../img/img-products/maceta-hexa.jpg"
+    },
+    {
+        "id": 4,
+        "nombre": "Bandeja Oval",
+        "descripcion": "Bandeja decorativa de cemento ideal para organizar accesorios o velas.",
+        "precio": 16800,
+        "imagen": "../img/img-products/bandeja-oval.jpg"
+    },
+    {
+        "id": 5,
+        "nombre": "Bandeja Rectangular",
+        "descripcion": "Perfecta para decorar baños, livings o dormitorios con estilo minimalista.",
+        "precio": 19400,
+        "imagen": "../img/img-products/bandeja-rectang.jpg"
+    },
+    {
+        "id": 6,
+        "nombre": "Portavela Oslo",
+        "descripcion": "Portavela artesanal realizado en cemento con terminación lisa.",
+        "precio": 9800,
+        "imagen": "../img/img-products/kit-portavelas-cemento.jpg"
+    },
+    {
+        "id": 7,
+        "nombre": "Portavela Doble",
+        "descripcion": "Diseño elegante para dos velas, ideal para crear ambientes cálidos.",
+        "precio": 12500,
+        "imagen": "../img/img-products/portavela-doble.jpg"
+    },
+    {
+        "id": 8,
+        "nombre": "Florero Minimalista",
+        "descripcion": "Florero de cemento con líneas simples y diseño moderno.",
+        "precio": 23900,
+        "imagen": "../img/img-products/florero.jpg"
+    },
+    {
+        "id": 9,
+        "nombre": "Porta Sahumerios",
+        "descripcion": "Accesorio decorativo para sahumerios con acabado artesanal.",
+        "precio": 7900,
+        "imagen": "../img/img-products/porta-sahumerio.jpg"
+    },
+    {
+        "id": 10,
+        "nombre": "Organizador de Escritorio",
+        "descripcion": "Organizador multifunción de cemento para escritorio o mesa de trabajo.",
+        "precio": 21500,
+        "imagen": "../img/img-products/organizador.jpg"
+    },
+    {
+        "id": 11,
+        "nombre": "Bowl Decorativo",
+        "descripcion": "Pieza decorativa realizada en cemento, ideal para centros de mesa.",
+        "precio": 18200,
+        "imagen": "../img/img-products/bowl.jpg"
+    },
+    {
+    "id": 12,
+    "nombre": "Reloj de Mesa",
+    "descripcion": "Reloj decorativo de cemento con diseño minimalista, ideal para escritorios y mesas de luz.",
+    "precio": 28900,
+    "imagen": "../img/img-products/reloj.jpg"
+}
+]
